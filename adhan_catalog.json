@@ -11,7 +11,7 @@
       "locationAr": "المسجد الحرام — مكة المكرمة",
       "category": "MAKKI",
       "fileName": "adhan_makkah.m4a",
-      "sizeBytes": 771232,
+      "sizeBytes": 1224285,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": "adhan_makkah"
@@ -26,7 +26,7 @@
       "locationAr": "المسجد الحرام — مكة المكرمة",
       "category": "MAKKI",
       "fileName": "adhan_makkah_raml.m4a",
-      "sizeBytes": 600412,
+      "sizeBytes": 1185086,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -41,7 +41,7 @@
       "locationAr": "المسجد الحرام — مكة المكرمة",
       "category": "MAKKI",
       "fileName": "adhan_makkah_fedah.m4a",
-      "sizeBytes": 659120,
+      "sizeBytes": 1300889,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -56,7 +56,7 @@
       "locationAr": "المسجد الحرام — مكة المكرمة",
       "category": "MAKKI",
       "fileName": "adhan_makkah_hadrawe.m4a",
-      "sizeBytes": 875120,
+      "sizeBytes": 1727408,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -71,7 +71,7 @@
       "locationAr": "المسجد الحرام — مكة المكرمة",
       "category": "MAKKI",
       "fileName": "adhan_makkah_bukhrare.m4a",
-      "sizeBytes": 881620,
+      "sizeBytes": 1740307,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -86,7 +86,7 @@
       "locationAr": "المسجد الحرام — مكة المكرمة",
       "category": "MAKKI",
       "fileName": "adhan_makkah_saad.m4a",
-      "sizeBytes": 686820,
+      "sizeBytes": 1355486,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -101,7 +101,7 @@
       "locationAr": "المسجد النبوي — المدينة المنورة",
       "category": "MADANI",
       "fileName": "adhan_madinah.m4a",
-      "sizeBytes": 594320,
+      "sizeBytes": 1172904,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -116,7 +116,7 @@
       "locationAr": "المسجد النبوي — المدينة المنورة",
       "category": "MADANI",
       "fileName": "adhan_madinah_2.m4a",
-      "sizeBytes": 737620,
+      "sizeBytes": 1455961,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -131,7 +131,7 @@
       "locationAr": "المسجد الأقصى — القدس",
       "category": "AL_AQSA",
       "fileName": "adhan_alaqsa.m4a",
-      "sizeBytes": 474820,
+      "sizeBytes": 936841,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -146,7 +146,7 @@
       "locationAr": "المسجد الأقصى — القدس",
       "category": "AL_AQSA",
       "fileName": "adhan_alaqsa_qazaz.m4a",
-      "sizeBytes": 708412,
+      "sizeBytes": 1398346,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -161,7 +161,7 @@
       "locationAr": "المسجد الأقصى — القدس",
       "category": "AL_AQSA",
       "fileName": "adhan_alaqsa_maghriby.m4a",
-      "sizeBytes": 579420,
+      "sizeBytes": 1143524,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -176,7 +176,7 @@
       "locationAr": "دمشق — سوريا",
       "category": "AL_AQSA",
       "fileName": "adhan_syria.m4a",
-      "sizeBytes": 692720,
+      "sizeBytes": 1367246,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -191,7 +191,7 @@
       "locationAr": "بيروت — لبنان",
       "category": "AL_AQSA",
       "fileName": "adhan_lebanon_saleh.m4a",
-      "sizeBytes": 778820,
+      "sizeBytes": 1537223,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -206,7 +206,7 @@
       "locationAr": "القاهرة — مصر",
       "category": "EGYPTIAN",
       "fileName": "adhan_abdulbasit.m4a",
-      "sizeBytes": 766320,
+      "sizeBytes": 1512572,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -221,7 +221,7 @@
       "locationAr": "القاهرة — مصر",
       "category": "EGYPTIAN",
       "fileName": "adhan_abdulbasit_cairo.m4a",
-      "sizeBytes": 628520,
+      "sizeBytes": 1240408,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -236,7 +236,7 @@
       "locationAr": "القاهرة — مصر",
       "category": "EGYPTIAN",
       "fileName": "adhan_hussary.m4a",
-      "sizeBytes": 399320,
+      "sizeBytes": 787788,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -251,7 +251,7 @@
       "locationAr": "مصر",
       "category": "EGYPTIAN",
       "fileName": "adhan_minshawi.m4a",
-      "sizeBytes": 787220,
+      "sizeBytes": 1553991,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -266,7 +266,7 @@
       "locationAr": "القاهرة — مصر",
       "category": "EGYPTIAN",
       "fileName": "adhan_refaat.m4a",
-      "sizeBytes": 637520,
+      "sizeBytes": 1258179,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -281,7 +281,7 @@
       "locationAr": "القاهرة — مصر",
       "category": "EGYPTIAN",
       "fileName": "adhan_mustafa_ismail.m4a",
-      "sizeBytes": 576259,
+      "sizeBytes": 1136888,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -296,7 +296,7 @@
       "locationAr": "القاهرة — مصر",
       "category": "EGYPTIAN",
       "fileName": "adhan_shuaisha.m4a",
-      "sizeBytes": 740120,
+      "sizeBytes": 1460834,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -311,7 +311,7 @@
       "locationAr": "القاهرة — مصر",
       "category": "EGYPTIAN",
       "fileName": "adhan_banna.m4a",
-      "sizeBytes": 519720,
+      "sizeBytes": 1025556,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -326,7 +326,7 @@
       "locationAr": "طنطا / القاهرة — مصر",
       "category": "EGYPTIAN",
       "fileName": "adhan_naqshbandi.m4a",
-      "sizeBytes": 428220,
+      "sizeBytes": 844821,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -341,7 +341,7 @@
       "locationAr": "القاهرة — مصر",
       "category": "EGYPTIAN",
       "fileName": "adhan_nuinaa.m4a",
-      "sizeBytes": 657520,
+      "sizeBytes": 1297736,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -356,7 +356,7 @@
       "locationAr": "الكويت",
       "category": "GULF",
       "fileName": "adhan_mishary.m4a",
-      "sizeBytes": 483904,
+      "sizeBytes": 954633,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -371,7 +371,7 @@
       "locationAr": "الرياض — السعودية",
       "category": "GULF",
       "fileName": "adhan_qatami.m4a",
-      "sizeBytes": 412773,
+      "sizeBytes": 813974,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -386,7 +386,7 @@
       "locationAr": "السعودية",
       "category": "GULF",
       "fileName": "adhan_dosari.m4a",
-      "sizeBytes": 570920,
+      "sizeBytes": 1126612,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -401,7 +401,7 @@
       "locationAr": "السعودية",
       "category": "GULF",
       "fileName": "adhan_surehi.m4a",
-      "sizeBytes": 645420,
+      "sizeBytes": 1273801,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -416,7 +416,7 @@
       "locationAr": "السعودية",
       "category": "GULF",
       "fileName": "adhan_daghriri.m4a",
-      "sizeBytes": 481847,
+      "sizeBytes": 950321,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -431,7 +431,7 @@
       "locationAr": "الرياض — السعودية",
       "category": "GULF",
       "fileName": "adhan_rajhi.m4a",
-      "sizeBytes": 773212,
+      "sizeBytes": 1526331,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -446,7 +446,7 @@
       "locationAr": "دبي — الإمارات",
       "category": "GULF",
       "fileName": "adhan_dubai.m4a",
-      "sizeBytes": 737212,
+      "sizeBytes": 1455244,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -461,7 +461,7 @@
       "locationAr": "إسطنبول — تركيا",
       "category": "WORLD",
       "fileName": "adhan_turkey.m4a",
-      "sizeBytes": 558320,
+      "sizeBytes": 1101818,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -476,7 +476,7 @@
       "locationAr": "يتضمن (الصلاة خير من النوم)",
       "category": "FAJR",
       "fileName": "adhan_fajr_makkah.m4a",
-      "sizeBytes": 697612,
+      "sizeBytes": 1377135,
       "isFajrSpecial": true,
       "isShortTone": false,
       "bundledRawName": "adhan_fajr_makkah"
@@ -491,7 +491,7 @@
       "locationAr": "المسجد النبوي — المدينة المنورة",
       "category": "FAJR",
       "fileName": "adhan_fajr_madinah.m4a",
-      "sizeBytes": 872212,
+      "sizeBytes": 1721962,
       "isFajrSpecial": true,
       "isShortTone": false,
       "bundledRawName": null
@@ -506,7 +506,7 @@
       "locationAr": "القاهرة — مصر (الفجر)",
       "category": "FAJR",
       "fileName": "adhan_fajr_abdulbasit.m4a",
-      "sizeBytes": 605188,
+      "sizeBytes": 1194102,
       "isFajrSpecial": true,
       "isShortTone": false,
       "bundledRawName": null
@@ -521,7 +521,7 @@
       "locationAr": "مصر (الفجر)",
       "category": "FAJR",
       "fileName": "adhan_fajr_toubar.m4a",
-      "sizeBytes": 902319,
+      "sizeBytes": 1781002,
       "isFajrSpecial": true,
       "isShortTone": false,
       "bundledRawName": null
@@ -536,7 +536,7 @@
       "locationAr": "القاهرة — مصر",
       "category": "FAJR",
       "fileName": "adhan_fajr_cairo.m4a",
-      "sizeBytes": 768420,
+      "sizeBytes": 1516872,
       "isFajrSpecial": true,
       "isShortTone": false,
       "bundledRawName": null
@@ -551,7 +551,7 @@
       "locationAr": "الكويت (الفجر)",
       "category": "FAJR",
       "fileName": "adhan_fajr_mishary.m4a",
-      "sizeBytes": 586320,
+      "sizeBytes": 1157139,
       "isFajrSpecial": true,
       "isShortTone": false,
       "bundledRawName": null
@@ -566,7 +566,7 @@
       "locationAr": "الكويت (الفجر)",
       "category": "FAJR",
       "fileName": "adhan_fajr_trablsy.m4a",
-      "sizeBytes": 718138,
+      "sizeBytes": 1417264,
       "isFajrSpecial": true,
       "isShortTone": false,
       "bundledRawName": null
@@ -581,7 +581,7 @@
       "locationAr": "الكويت",
       "category": "FAJR",
       "fileName": "adhan_fajr_kuwait.m4a",
-      "sizeBytes": 656820,
+      "sizeBytes": 1296446,
       "isFajrSpecial": true,
       "isShortTone": false,
       "bundledRawName": null
@@ -596,7 +596,7 @@
       "locationAr": "الجزائر",
       "category": "FAJR",
       "fileName": "adhan_fajr_algeria.m4a",
-      "sizeBytes": 554920,
+      "sizeBytes": 1095082,
       "isFajrSpecial": true,
       "isShortTone": false,
       "bundledRawName": null
@@ -611,7 +611,7 @@
       "locationAr": "العراق (الفجر)",
       "category": "FAJR",
       "fileName": "adhan_fajr_iraq.m4a",
-      "sizeBytes": 673319,
+      "sizeBytes": 1328743,
       "isFajrSpecial": true,
       "isShortTone": false,
       "bundledRawName": null
@@ -626,7 +626,7 @@
       "locationAr": "السعودية (الفجر)",
       "category": "FAJR",
       "fileName": "adhan_fajr_mejlad.m4a",
-      "sizeBytes": 694668,
+      "sizeBytes": 1370891,
       "isFajrSpecial": true,
       "isShortTone": false,
       "bundledRawName": null
@@ -641,7 +641,7 @@
       "locationAr": "القاهرة — مصر (الفجر)",
       "category": "FAJR",
       "fileName": "adhan_fajr_abdulbasit_2.m4a",
-      "sizeBytes": 918120,
+      "sizeBytes": 1812389,
       "isFajrSpecial": true,
       "isShortTone": false,
       "bundledRawName": null
@@ -656,7 +656,7 @@
       "locationAr": "الكويت (الفجر)",
       "category": "FAJR",
       "fileName": "adhan_fajr_mishary_2.m4a",
-      "sizeBytes": 902620,
+      "sizeBytes": 1781870,
       "isFajrSpecial": true,
       "isShortTone": false,
       "bundledRawName": null
@@ -671,7 +671,7 @@
       "locationAr": "الكويت",
       "category": "FAJR",
       "fileName": "adhan_fajr_kuwait_2.m4a",
-      "sizeBytes": 587320,
+      "sizeBytes": 1159146,
       "isFajrSpecial": true,
       "isShortTone": false,
       "bundledRawName": null
@@ -686,7 +686,7 @@
       "locationAr": "أم القيوين — الإمارات",
       "category": "FAJR",
       "fileName": "adhan_fajr_uaq.m4a",
-      "sizeBytes": 595720,
+      "sizeBytes": 1175771,
       "isFajrSpecial": true,
       "isShortTone": false,
       "bundledRawName": null
@@ -701,7 +701,7 @@
       "locationAr": "نداء الفجر",
       "category": "FAJR",
       "fileName": "adhan_fajr_aburaheq.m4a",
-      "sizeBytes": 914020,
+      "sizeBytes": 1804363,
       "isFajrSpecial": true,
       "isShortTone": false,
       "bundledRawName": null
@@ -716,7 +716,7 @@
       "locationAr": "المسجد الحرام — مكة المكرمة",
       "category": "MAKKI",
       "fileName": "adhan_makkah_mala_2.m4a",
-      "sizeBytes": 672720,
+      "sizeBytes": 1327690,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -731,7 +731,7 @@
       "locationAr": "المسجد الحرام — مكة المكرمة",
       "category": "MAKKI",
       "fileName": "adhan_makkah_mala_3.m4a",
-      "sizeBytes": 640012,
+      "sizeBytes": 1263339,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -746,7 +746,7 @@
       "locationAr": "المسجد الحرام — مكة المكرمة",
       "category": "MAKKI",
       "fileName": "adhan_makkah_mala_4.m4a",
-      "sizeBytes": 497120,
+      "sizeBytes": 980840,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -761,7 +761,7 @@
       "locationAr": "المسجد الحرام — مكة المكرمة",
       "category": "MAKKI",
       "fileName": "adhan_makkah_mala_5.m4a",
-      "sizeBytes": 633712,
+      "sizeBytes": 1250870,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -776,7 +776,7 @@
       "locationAr": "الرياض — السعودية",
       "category": "GULF",
       "fileName": "adhan_riyadh.m4a",
-      "sizeBytes": 574220,
+      "sizeBytes": 1133205,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -791,7 +791,7 @@
       "locationAr": "الرياض — السعودية",
       "category": "GULF",
       "fileName": "adhan_rajhi_2.m4a",
-      "sizeBytes": 452812,
+      "sizeBytes": 893558,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -806,7 +806,7 @@
       "locationAr": "السعودية",
       "category": "GULF",
       "fileName": "adhan_obaid_1.m4a",
-      "sizeBytes": 939820,
+      "sizeBytes": 1855393,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -821,7 +821,7 @@
       "locationAr": "السعودية",
       "category": "GULF",
       "fileName": "adhan_zamel.m4a",
-      "sizeBytes": 542277,
+      "sizeBytes": 1069841,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -836,7 +836,7 @@
       "locationAr": "السعودية",
       "category": "GULF",
       "fileName": "adhan_zahrane.m4a",
-      "sizeBytes": 594155,
+      "sizeBytes": 1172451,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -851,7 +851,7 @@
       "locationAr": "جدة — السعودية",
       "category": "GULF",
       "fileName": "adhan_arkani.m4a",
-      "sizeBytes": 496320,
+      "sizeBytes": 979407,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -866,7 +866,7 @@
       "locationAr": "مصر",
       "category": "EGYPTIAN",
       "fileName": "adhan_abdulbasit_2.m4a",
-      "sizeBytes": 773212,
+      "sizeBytes": 1526331,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -881,7 +881,7 @@
       "locationAr": "مصر",
       "category": "EGYPTIAN",
       "fileName": "adhan_abdulbasit_3.m4a",
-      "sizeBytes": 585993,
+      "sizeBytes": 1156311,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -896,7 +896,7 @@
       "locationAr": "مصر",
       "category": "EGYPTIAN",
       "fileName": "adhan_minshawi_2.m4a",
-      "sizeBytes": 773036,
+      "sizeBytes": 1525651,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -911,7 +911,7 @@
       "locationAr": "مصر",
       "category": "EGYPTIAN",
       "fileName": "adhan_toubar.m4a",
-      "sizeBytes": 827420,
+      "sizeBytes": 1633247,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -926,7 +926,7 @@
       "locationAr": "مصر",
       "category": "EGYPTIAN",
       "fileName": "adhan_omran_mansur.m4a",
-      "sizeBytes": 337620,
+      "sizeBytes": 665966,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -941,7 +941,7 @@
       "locationAr": "مصر",
       "category": "EGYPTIAN",
       "fileName": "adhan_dahbe.m4a",
-      "sizeBytes": 850246,
+      "sizeBytes": 1678301,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -956,7 +956,7 @@
       "locationAr": "مصر",
       "category": "EGYPTIAN",
       "fileName": "adhan_metwale.m4a",
-      "sizeBytes": 529620,
+      "sizeBytes": 1045047,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -971,7 +971,7 @@
       "locationAr": "مصر",
       "category": "EGYPTIAN",
       "fileName": "adhan_ahmad_ali_egypt.m4a",
-      "sizeBytes": 658620,
+      "sizeBytes": 1299886,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -986,7 +986,7 @@
       "locationAr": "فلسطين",
       "category": "AL_AQSA",
       "fileName": "adhan_palestine_khatab.m4a",
-      "sizeBytes": 573396,
+      "sizeBytes": 1131269,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -1001,7 +1001,7 @@
       "locationAr": "عمّان — الأردن",
       "category": "AL_AQSA",
       "fileName": "adhan_jordan_albane.m4a",
-      "sizeBytes": 249641,
+      "sizeBytes": 492120,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -1016,7 +1016,7 @@
       "locationAr": "الدار البيضاء — المغرب",
       "category": "WORLD",
       "fileName": "adhan_kazabri.m4a",
-      "sizeBytes": 741869,
+      "sizeBytes": 1464141,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -1031,7 +1031,7 @@
       "locationAr": "المغرب",
       "category": "WORLD",
       "fileName": "adhan_marush.m4a",
-      "sizeBytes": 437577,
+      "sizeBytes": 863228,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -1046,7 +1046,7 @@
       "locationAr": "الجزائر",
       "category": "WORLD",
       "fileName": "adhan_mahsas_algeria.m4a",
-      "sizeBytes": 723820,
+      "sizeBytes": 1428730,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -1061,7 +1061,7 @@
       "locationAr": "الجزائر",
       "category": "WORLD",
       "fileName": "adhan_riad_algeria.m4a",
-      "sizeBytes": 563720,
+      "sizeBytes": 1112567,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -1076,7 +1076,7 @@
       "locationAr": "تونس",
       "category": "WORLD",
       "fileName": "adhan_tunisia.m4a",
-      "sizeBytes": 450720,
+      "sizeBytes": 889258,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -1091,7 +1091,7 @@
       "locationAr": "اليمن / الخليج",
       "category": "GULF",
       "fileName": "adhan_yamani.m4a",
-      "sizeBytes": 625920,
+      "sizeBytes": 1235392,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -1106,7 +1106,7 @@
       "locationAr": "البحرين",
       "category": "GULF",
       "fileName": "adhan_junayd.m4a",
-      "sizeBytes": 474420,
+      "sizeBytes": 935981,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -1121,7 +1121,7 @@
       "locationAr": "الكويت",
       "category": "GULF",
       "fileName": "adhan_nafees.m4a",
-      "sizeBytes": 666120,
+      "sizeBytes": 1314791,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -1136,7 +1136,7 @@
       "locationAr": "الكويت",
       "category": "GULF",
       "fileName": "adhan_kuwait.m4a",
-      "sizeBytes": 445820,
+      "sizeBytes": 879513,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -1151,7 +1151,7 @@
       "locationAr": "مسقط — عُمان",
       "category": "GULF",
       "fileName": "adhan_muscat.m4a",
-      "sizeBytes": 474820,
+      "sizeBytes": 936841,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -1166,7 +1166,7 @@
       "locationAr": "عجمان — الإمارات",
       "category": "GULF",
       "fileName": "adhan_ajman.m4a",
-      "sizeBytes": 438020,
+      "sizeBytes": 864178,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -1181,7 +1181,7 @@
       "locationAr": "الدوحة — قطر",
       "category": "GULF",
       "fileName": "adhan_qatar_amade.m4a",
-      "sizeBytes": 596592,
+      "sizeBytes": 1177170,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -1196,7 +1196,7 @@
       "locationAr": "كوالالمبور — ماليزيا",
       "category": "WORLD",
       "fileName": "adhan_malaysia.m4a",
-      "sizeBytes": 620615,
+      "sizeBytes": 1224407,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -1211,7 +1211,7 @@
       "locationAr": "جاكرتا — إندونيسيا",
       "category": "WORLD",
       "fileName": "adhan_indonesia.m4a",
-      "sizeBytes": 618412,
+      "sizeBytes": 1220630,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -1226,7 +1226,7 @@
       "locationAr": "باكستان",
       "category": "WORLD",
       "fileName": "adhan_pakistan.m4a",
-      "sizeBytes": 571820,
+      "sizeBytes": 1128475,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -1241,7 +1241,7 @@
       "locationAr": "الهند",
       "category": "WORLD",
       "fileName": "adhan_india.m4a",
-      "sizeBytes": 340020,
+      "sizeBytes": 670696,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -1256,7 +1256,7 @@
       "locationAr": "بروناي",
       "category": "WORLD",
       "fileName": "adhan_brunei.m4a",
-      "sizeBytes": 644720,
+      "sizeBytes": 1272368,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
@@ -1271,7 +1271,7 @@
       "locationAr": "جزر المالديف",
       "category": "WORLD",
       "fileName": "adhan_maldives.m4a",
-      "sizeBytes": 582020,
+      "sizeBytes": 1148683,
       "isFajrSpecial": false,
       "isShortTone": false,
       "bundledRawName": null
